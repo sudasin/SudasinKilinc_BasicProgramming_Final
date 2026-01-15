@@ -1,0 +1,15 @@
+{
+  "loyalty": 9,
+  "stage": 0,
+  "progress": 1,
+  "inventory": [
+    "netoff",
+    "repstop",
+    "memclean",
+    "cacheclean",
+    "looplock",
+    "fireball"
+  ],
+  "risky_items": [],
+  "item_check": false
+}
